@@ -6,9 +6,7 @@ A hand-wired 3×3 mechanical macro pad built with a Pro Micro, QMK firmware, a r
 
 ## Demo
 
-**[Watch the macro pad demo](docs/macropad-demo.mov)**
-
-GitHub may open the video in a separate page instead of playing it directly inside the README.
+**[Watch the macro pad demo](https://drive.google.com/file/d/1nzSAtsuSzPoANagTqvSOY9ypDpwWJ7aN/view?usp=sharing)**
 
 ## Features
 
@@ -138,8 +136,7 @@ custom-macropad/
 ├── docs/
 │   ├── finished-macropad.jpeg
 │   ├── matrix-wiring.jpeg
-│   ├── final-wiring.jpeg
-│   └── macropad-demo.mov
+│   └── final-wiring.jpeg
 └── README.md
 ```
 
