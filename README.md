@@ -6,7 +6,8 @@ A hand-wired 3×3 mechanical macro pad built with a Pro Micro, QMK firmware, a r
 
 ## Demo
 
-**[Watch the macro pad demo](https://drive.google.com/file/d/1nzSAtsuSzPoANagTqvSOY9ypDpwWJ7aN/view?usp=sharing)**
+[![Watch the macro pad demo](docs/finished-macropad.jpeg)](https://drive.google.com/file/d/1nzSAtsuSzPoANagTqvSOY9ypDpwWJ7aN/view?usp=sharing)
+
 
 ## Features
 
